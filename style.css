@@ -1,0 +1,333 @@
+*{
+    padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+
+
+
+
+.kok{
+background: rgba(0, 159, 245, 0.71);
+width: 243px;
+height: 50px;
+
+border-radius: 10px;
+display: flex;
+box-shadow: 0px 4px 4px 0px rgba(218, 211, 255, 1);
+
+}
+
+
+
+
+.css{
+    width: 50px;
+    height: 50px;
+    gap: 50px;
+}
+
+
+.img{
+        margin-top:7px ;
+    width: 32px;
+    height: 32px;
+margin-left: 24px;
+}
+
+
+.text{
+    font-family: 'Roboto' ,sans-serif;
+font-weight: 600;
+
+font-size: 17px;
+
+color: white;
+display: flex;
+align-items: center;
+margin-left: 15px;
+}
+
+
+
+.tex{
+
+}
+
+.bok{
+    font-family: 'Roboto', sans-serif;
+font-weight: 700;
+font-style: Bold;
+font-size: 22px;
+color: white;
+padding-top: 17px;
+}
+
+.end{
+    font-family: 'Roboto', sans-serif;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+color: white;
+padding-top: 17px;
+padding-left: 380px;
+}
+
+
+
+
+.end{
+    display: flex;
+}
+
+
+.c{
+    width: 20px;
+    height: 12px;
+   margin-top: 10px;
+   margin-left: 6px;
+}
+
+
+.te{
+    font-family: 'Roboto', sans-serif;
+font-weight: 700;
+font-style: Bold;
+font-size: 36px;
+
+
+}
+
+.big{
+    width: 604px;
+height: 103px;
+
+background-color: rgba(255, 198, 17, 1);
+border-radius: 50px;
+border-width: 11px;
+
+}
+
+
+
+
+.container{
+    display: flex;
+    gap: 20px;
+    padding-top: 30px;
+    padding-left: 50px;
+}
+
+
+header{
+
+
+}
+
+
+.umuman{
+ background-image: url(./image.png);
+    width: 100%;
+ background-repeat: no-repeat;
+    background-size: cover;
+
+height: 120vh;
+}
+
+
+
+
+.container{
+        display: flex;
+    gap: 60px;
+    padding-top: 30px;
+    padding-left: 50px;
+}
+
+
+.kotta{
+    display: flex;
+    justify-content: center;
+       width: 603px;
+height: 103px;
+
+background-color: rgba(255, 198, 17, 1);
+border-radius: 50px;
+ border: 11px solid rgba(90, 85, 85, 1);
+ margin-left: 450px;
+ margin-top: 200px;
+}
+
+
+.te{
+    display: flex;
+    align-items: center;
+
+
+}
+
+
+
+
+.rasmlar{
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    margin-top: 110px;
+}
+
+
+
+
+.umuman2{
+ background-color: black;
+        width: 100%;
+
+
+height: 160vh;
+}
+
+
+
+.tepa{
+    font-family: 'Roboto' , sans-serif;
+font-weight: 600;
+color: white;
+font-size: 64px;
+
+margin-left: 500px;
+
+}
+
+
+
+.foto{
+    margin-top: 100px;
+
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    object-fit: cover;
+}
+
+
+.bigtext{
+    color: white;
+        font-family: 'Roboto' , sans-serif;
+
+font-weight: 600;
+
+font-size: 27px;
+
+
+}
+
+
+
+
+
+
+
+
+.button{
+    font-family: 'Inter', sans-serif;
+font-weight: 700;
+font-style: Bold;
+font-size: 30px;
+background-color: rgb(111, 111, 111);
+width: 240px;
+height: 64px;
+margin-top: 100px;
+display: flex;
+justify-content: center;
+align-items: center;
+box-shadow: 0px 7px 12.8px 0px rgba(255, 255, 255, 1);
+
+}
+
+
+
+
+
+.button2{
+        font-family: 'Inter', sans-serif;
+font-weight: 700;
+font-style: Bold;
+font-size: 30px;
+background-color:rgba(255, 194, 0, 1);
+width: 240px;
+height: 64px;
+margin-top: 100px;
+display: flex;
+justify-content: center;
+align-items: center;
+box-shadow: 0px 7px 12.8px 0px rgba(255, 255, 255, 1);
+color: black;
+}
+
+
+
+.vashe{
+    margin-top: 200px;
+}
+
+
+
+
+
+.ogiri{
+    background-color: rgba(255, 198, 17, 1);
+    width: 100%;
+height: 158px;
+
+
+}
+
+
+.v{
+    display: flex;
+    align-items: center;
+    padding-top: 50px;
+    padding-left: 50px;
+}
+
+
+
+.o{
+    color: black;
+    font-family: 'Inter', sans-serif;
+}
+
+.vay{
+    display: flex;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
